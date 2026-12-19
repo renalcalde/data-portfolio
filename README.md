@@ -25,7 +25,8 @@ In this section, I will list and briefly describe my data analytics projects.
 
 | Project Link | Date | Libraries | Description | Dashboard |
 | --- | --- | --- | --- | --- |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) <a id="8-week-sql-challenge"></a>| Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
+|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/data-projects/tree/main/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | N/A |
+|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
@@ -49,4 +50,3 @@ University of California, Davis: Bachelor in Science, Cognitive Science (w/ a Co
 ## Contact
 - [Linkedin](https://www.linkedin.com/in/renalcalde/)
 - [Tableau](https://public.tableau.com/app/profile/ren.alcalde/vizzes)
-- Email: aalcalderen@gmail.com
