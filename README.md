@@ -23,25 +23,25 @@ In this section, I will list and briefly describe my data analytics projects.
 
 ### Python
 
-| Project Link | Date | Libraries | Description | Dashboard |
+| Project Link | Date | Libraries | Description | Deliverable |
 | --- | --- | --- | --- | --- |
-|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/data-projects/tree/main/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | N/A |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
+|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/data-projects/tree/main/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
+|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
 *All projects use PostgreSQL*
 
-| Project Link | Date | Concepts | Description | Dashboard |
+| Project Link | Date | Concepts | Description | Deliverable |
 | --- | --- | --- | --- | --- |
-|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/data-projects/tree/main/fremont-bridge-traffic) | Dec 2026 | Transportation analysis | This project analyzes 14 years of Fremont Bridge crossing data to guide the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Fremont Bridge: Bike & Scooter Traffic, When to Maintain & Whether to Invest](https://github.com/renalcalde/data-projects/blob/main/fremont-bridge-traffic/docs/Fremont-Bridge-Traffic.pdf) |
-|🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/data-projects/tree/main/warehouse-retail-sales-v2) | Dec 2026 | Sales analysis | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Warehouse and Retail Sales Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
-|💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | SQL fundementals | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | N/A |
-|🏛️ [California Outreach Spending](https://github.com/renalcalde/data-projects/tree/main/california-outreach-spending) | Oct 2026 | Public spending analysis | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [California DGS Outreach Spend Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
+|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/data-projects/tree/main/fremont-bridge-traffic) | Dec 2026 | Data cleaning, CTEs, window functions, date functions | This project analyzes 14 years of Fremont Bridge crossing data to guide the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Presentation](https://github.com/renalcalde/data-projects/blob/main/fremont-bridge-traffic/docs/Fremont-Bridge-Traffic.pdf) |
+|🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/data-projects/tree/main/warehouse-retail-sales-v2) | Dec 2026 | Sales analysis | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
+|💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | SQL fundementals | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
+|🏛️ [California Outreach Spending](https://github.com/renalcalde/data-projects/tree/main/california-outreach-spending) | Oct 2026 | Public spending analysis | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
 
 ### R
 
-| Project Link | Date | Packages | Description | Format |
+| Project Link | Date | Packages | Description | Deliverable |
 | --- | --- | --- | --- | --- |
 | 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/data-projects/tree/main/suppression-by-sex) | Mar 2025 | Hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
 
