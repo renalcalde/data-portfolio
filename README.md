@@ -12,21 +12,14 @@ This repository aims to showcase my projects and tracks my growth as a data anal
 ## Table of Contents
 - [About Me](#about-me)
 - [Portfolio Projects](#portfolio-projects)
-  - [Python](#python)
   - [SQL](#sql)
+  - [Python](#python)
   - [R](#r)
 - [Education](#education)
 - [Contact](#contact)
 
 ## Portfolio Projects
 In this section, I will list and briefly describe my data analytics projects.
-
-### Python
-
-| Project Link | Date | Libraries | Description | Deliverable |
-| --- | --- | --- | --- | --- |
-|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/data-projects/tree/main/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
@@ -38,6 +31,13 @@ In this section, I will list and briefly describe my data analytics projects.
 |🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/data-projects/tree/main/warehouse-retail-sales-v2) | Dec 2026 | Data cleaning, joins, CTEs, window functions | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
 |💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | Joins, CTEs, window functions, date functions | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
 |🏛️ [California Outreach Spending](https://github.com/renalcalde/data-projects/tree/main/california-outreach-spending) | Oct 2026 | Data cleaning, joins, conditional logic, aggregations | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
+
+### Python
+
+| Project Link | Date | Libraries | Description | Deliverable |
+| --- | --- | --- | --- | --- |
+|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/data-projects/tree/main/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
+|🎓 [College Student Health Analysis](https://github.com/renalcalde/data-projects/tree/main/student-health-analysis-v2) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### R
 
