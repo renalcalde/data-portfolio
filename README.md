@@ -1,4 +1,4 @@
-# Ren Alcalde - Data Analyst Portfolio
+# Ren's Data Portfolio
 
 ## About Me
 Hi, I'm Ren 👋
