@@ -7,7 +7,7 @@ I hold a degree in Cognitive Science with a Computational Emphasis and a minor i
 
 After taking a research course during my academics, I discovered my passion for uncovering hidden patterns behind messy data. My coursework provided me with a solid foundation in programming, which I’ve continued to build on through online courses and personal projects.
 
-This repository aims to showcases my projects and tracks my growth as a data analyst.
+This repository aims to showcase my projects and tracks my growth as a data analyst.
 
 ## Table of Contents
 - [About Me](#about-me)
