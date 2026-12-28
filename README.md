@@ -3,11 +3,13 @@
 ## About Me
 Hi, I'm Ren 👋
 
-I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology. Between customer-facing roles and academic research, I've learned to pair technical skills with an understanding of human behavior and operational workflow. 
+I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology.
 
-After taking a research course during my academics, I discovered my passion for uncovering hidden patterns behind messy data. I've since built on my programming skills through online courses and personal projects using SQL, Python and Tableau. I'm interested in using data analysis and statistical research to understand human behavior, evaluate public programs and improve real-world systems. 
+Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it.
 
-This repository aims to showcase my projects and tracks my growth as a data analyst.
+Through projects using SQL, Python, and Tableau, I’m exploring how patterns in data can reveal opportunities for improvement.
+
+This portfolio showcases my projects and my growth as a data analyst.
 
 ## Table of Contents
 - [About Me](#about-me)
