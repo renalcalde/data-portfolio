@@ -1,4 +1,4 @@
-# Ren's Data Analytics Portfolio
+# Ren's Data Portfolio
 
 A collection of my data analytics projects exploring real-world questions through SQL, Python, and Tableau.
 
