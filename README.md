@@ -5,7 +5,7 @@ A collection of my data analytics projects exploring real-world questions throug
 ## Projects
 
 ### SQL
-*All projects use PostgreSQL*
+*All SQL projects use PostgreSQL*
 
 | Project Link | Concepts | Description | Deliverable |
 | --- | --- | --- | --- |
