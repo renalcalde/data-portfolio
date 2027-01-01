@@ -37,6 +37,7 @@ In this section, I will list and briefly describe my data analytics projects.
 
 | Project Link | Date | Libraries | Description | Deliverable |
 | --- | --- | --- | --- | --- |
+🔬 [Why Psychiatric Trials Stop: A Look into Recruitment]() | Dec 2026 | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
 |🛍️ [Sales and Customer Retention](https://github.com/renalcalde/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
 |🎓 [College Student Health Analysis](https://github.com/renalcalde/student-health-analysis) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
