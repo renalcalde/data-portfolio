@@ -1,7 +1,7 @@
-# Ren's Data Portfolio
+# REN's Data Project Portfolio
 
 ## About Me
-Hi, I'm Ren 👋
+Hi, I'm REN 👋
 
 I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology.
 
