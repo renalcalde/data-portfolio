@@ -1,12 +1,6 @@
-# Ren's Data Analytic Portfolio
+# Ren's Data Analytics Portfolio
 
 A collection of my data analytics projects exploring real-world questions through SQL, Python, and Tableau.
-
-## Table of Contents
-- [Projects](#projects)
-  - [SQL](#sql)
-  - [Python](#python)
-  - [R](#r)
 
 ## Projects
 
@@ -15,7 +9,7 @@ A collection of my data analytics projects exploring real-world questions throug
 
 | Project Link | Date | Concepts | Description | Deliverable |
 | --- | --- | --- | --- | --- |
-|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/fremont-bridge-traffic) | Dec 2026 | Data cleaning, CTEs, window functions, date functions | This project analyzes 14 years of Fremont Bridge crossing data to guide the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Presentation](https://github.com/renalcalde/fremont-bridge-traffic/blob/main/docs/Fremont-Bridge-Traffic.pdf) |
+|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/fremont-bridge-traffic) | Dec 2026 | Data cleaning, CTEs, window functions, date functions | This project analyzes 14 years of Fremont Bridge crossing data with recommendations for the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Presentation](https://github.com/renalcalde/fremont-bridge-traffic/blob/main/docs/Fremont-Bridge-Traffic.pdf) |
 |🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/warehouse-retail-sales) | Dec 2026 | Data cleaning, joins, CTEs, window functions | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
 |💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | Joins, CTEs, window functions, date functions | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
 
@@ -23,9 +17,7 @@ A collection of my data analytics projects exploring real-world questions throug
 
 | Project Link | Date | Libraries | Description | Deliverable |
 | --- | --- | --- | --- | --- |
-🔬 [Why Psychiatric Trials Stop: A Look into Recruitment]() | Dec 2026 | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
-|🛍️ [Sales and Customer Retention](https://github.com/renalcalde/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/student-health-analysis) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
+🔬 [Why Psychiatric Trials Stop: A Look into Recruitment](https://github.com/renalcalde/psychiatric-trials) | Dec 2026 | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
 
 ## R
 
