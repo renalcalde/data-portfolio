@@ -5,8 +5,7 @@ Hi, I'm REN 👋
 
 I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology.
 
-Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it.
-Through projects using SQL, Python, and Tableau, I uncover patterns in data that point to practical improvements.
+Customer service taught me to spot the problem behind a request, and research sparked my curiosity about how data can help solve it. Now I use SQL, Python and Tableau to dig into research and operations questions and find what could work better.
 
 This portfolio showcases my projects and my growth as a data analyst.
 
