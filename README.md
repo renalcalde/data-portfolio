@@ -7,20 +7,20 @@ A collection of my data analytics projects exploring real-world questions throug
 ### SQL
 *All projects use PostgreSQL*
 
-| Project Link | Date | Concepts | Description | Deliverable |
-| --- | --- | --- | --- | --- |
-|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/fremont-bridge-traffic) | Dec 2026 | Data cleaning, CTEs, window functions, date functions | This project analyzes 14 years of Fremont Bridge crossing data with recommendations for the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Presentation](https://github.com/renalcalde/fremont-bridge-traffic/blob/main/docs/Fremont-Bridge-Traffic.pdf) |
-|🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/warehouse-retail-sales) | Dec 2026 | Data cleaning, joins, CTEs, window functions | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
-|💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | Joins, CTEs, window functions, date functions | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
+| Project Link | Concepts | Description | Deliverable |
+| --- | --- | --- | --- |
+|🚴 [Fremont Bridge Bike & Scooter Traffic](https://github.com/renalcalde/fremont-bridge-traffic) | Data cleaning, CTEs, window functions, date functions | This project analyzes 14 years of Fremont Bridge crossing data with recommendations for the Seattle Department of Transportation's maintenance scheduling and bike and pedestrian infrastructure investment.| [Presentation](https://github.com/renalcalde/fremont-bridge-traffic/blob/main/docs/Fremont-Bridge-Traffic.pdf) |
+|🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/warehouse-retail-sales) | Data cleaning, joins, CTEs, window functions | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
+|💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Joins, CTEs, window functions, date functions | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
 
 ## Python
 
-| Project Link | Date | Libraries | Description | Deliverable |
-| --- | --- | --- | --- | --- |
-🔬 [Why Psychiatric Trials Stop: A Look into Recruitment](https://github.com/renalcalde/psychiatric-trials) | Dec 2026 | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
+| Project Link | Libraries | Description | Deliverable |
+| --- | --- | --- | --- |
+🔬 [Why Psychiatric Trials Stop: A Look into Recruitment](https://github.com/renalcalde/psychiatric-trials) | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
 
 ## R
 
-| Project Link | Date | Packages | Description | Deliverable |
-| --- | --- | --- | --- | --- |
-| 🧠 [Sex Differences in Emotional Suppression](https://github.com/renalcalde/emotional-suppression) | Mar 2025 | Hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between male and female.| [Research Paper](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-research-paper.pdf), [Poster](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-poster.png)|
+| Project Link | Packages | Description | Deliverable |
+| --- | --- | --- | --- |
+| 🧠 [Sex Differences in Emotional Suppression](https://github.com/renalcalde/emotional-suppression) | Hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between male and female.| [Research Paper](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-research-paper.pdf), [Poster](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-poster.png)|
