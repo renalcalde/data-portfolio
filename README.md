@@ -1,28 +1,16 @@
-# REN's Data Project Portfolio
+# Ren's Data Analytic Portfolio
 
-## About Me
-Hi, I'm REN 👋
-
-I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology.
-
-Customer service taught me to spot the problem behind a request, and research sparked my curiosity about how data can help solve it. Now I use SQL, Python and Tableau to dig into research and operations questions and find what could work better.
-
-This portfolio showcases my projects and my growth as a data analyst.
+A collection of my data analytics projects exploring real-world questions through SQL, Python, and Tableau.
 
 ## Table of Contents
-- [About Me](#about-me)
-- [Portfolio Projects](#portfolio-projects)
+- [Projects](#projects)
   - [SQL](#sql)
   - [Python](#python)
   - [R](#r)
-- [Education](#education)
-- [Contact](#contact)
 
-## Portfolio Projects
-In this section, I will list and briefly describe my data analytics projects.
+## Projects
 
 ### SQL
-
 *All projects use PostgreSQL*
 
 | Project Link | Date | Concepts | Description | Deliverable |
@@ -31,7 +19,7 @@ In this section, I will list and briefly describe my data analytics projects.
 |🍺 [Warehouse and Retail Sales Analysis](https://github.com/renalcalde/warehouse-retail-sales) | Dec 2026 | Data cleaning, joins, CTEs, window functions | A remake of an early data project, analyzing the Montgomery County Warehouse and Retail Sales dataset to examine sales trends, evaluate product performance, and identify key sales drivers. | [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/warehouseandretaildashboard/dashboard) |
 |💡 [8 Week SQL Challenge](https://github.com/renalcalde/data-projects/tree/main/8-week-sql-challenge) | Nov 2026 | Joins, CTEs, window functions, date functions | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | --- |
 
-### Python
+## Python
 
 | Project Link | Date | Libraries | Description | Deliverable |
 | --- | --- | --- | --- | --- |
@@ -39,15 +27,8 @@ In this section, I will list and briefly describe my data analytics projects.
 |🛍️ [Sales and Customer Retention](https://github.com/renalcalde/sales-customer-retention) | Dec 2026 | pandas, numpy, matplotlib | An analysis of a UK-based online retailer's transactions to identify what drives sales and which customers to prioritize, with the goal of growing revenue and improving customer retention. | --- |
 |🎓 [College Student Health Analysis](https://github.com/renalcalde/student-health-analysis) | Dec 2026 | pandas, numpy, matplotlib | A remake of an early data project, analyzing 50,000 student health records with Python and Tableau to identify the lifestyle factors most strongly associated with health conditions.| [Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
-### R
+## R
 
 | Project Link | Date | Packages | Description | Deliverable |
 | --- | --- | --- | --- | --- |
 | 🧠 [Sex Differences in Emotional Suppression](https://github.com/renalcalde/emotional-suppression) | Mar 2025 | Hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between male and female.| [Research Paper](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-research-paper.pdf), [Poster](https://github.com/renalcalde/emotional-suppression/blob/main/docs/academic-poster.png)|
-
-## Education
-University of California, Davis: Bachelor in Science, Cognitive Science (w/ a Computational Emphasis) and a minor in Psychology
-
-## Contact
-- [Linkedin](https://www.linkedin.com/in/renalcalde/)
-- [Tableau](https://public.tableau.com/app/profile/ren.alcalde/vizzes)
