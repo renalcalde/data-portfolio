@@ -6,7 +6,6 @@ Hi, I'm Ren 👋
 I hold a degree in Cognitive Science with a Computational Emphasis and a minor in Psychology.
 
 Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it.
-
 Through projects using SQL, Python, and Tableau, I uncover patterns in data that point to practical improvements.
 
 This portfolio showcases my projects and my growth as a data analyst.
