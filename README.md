@@ -17,7 +17,7 @@ A collection of my data analytics projects exploring real-world questions throug
 
 | Project Link | Libraries | Description | Deliverable |
 | --- | --- | --- | --- |
-🔬 [Why Psychiatric Trials Stop: A Look into Recruitment](https://github.com/renalcalde/psychiatric-trials) | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. Single-site trials had a higher rate (4.0% vs. 2.4%, p = 0.009), though the gap was not consistent across various groups. | --- |
+🔬 [Why Psychiatric Trials Stop: A Look into Recruitment](https://github.com/renalcalde/psychiatric-trials) | pandas, numpy, matplotlib, scipy | Analyzed 4,137 psychiatric clinical trials from ClinicalTrials.gov to compare recruitment-related terminations at single-site and multi-site studies. | --- |
 
 ## R
 
